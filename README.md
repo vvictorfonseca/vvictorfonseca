@@ -12,18 +12,7 @@
     <a href = "mailto:vvictor.h.fonseca@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   </div>
 
-##
-  
-### 🎧 Music
-  
-Listen to NAVE MÃE on <a href = "https://open.spotify.com/artist/3C8DoOi5SypwXYUNQ6YnK8?si=Z6U0wI4fS--A-r5QNINkQg" target="_blank"><img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" target="_blank"></a>
-  
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=vvictorfonseca1)
-  
-##
-
-
-  
+##  
 
 
 
